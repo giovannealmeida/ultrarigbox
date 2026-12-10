@@ -1,0 +1,539 @@
+{
+  "format": "ultrarig-preset",
+  "version": 1,
+  "min_reader": 1,
+  "kind": "preset",
+  "exported": "2026-12-10T14:43:51Z",
+  "app": "UltraRig web alpha14",
+  "presets": [
+    {
+      "meta": {
+        "name": "Whammy",
+        "description": "Dual whammy preset for Like a Stone by Audioslave",
+        "tags": [
+          "whammy"
+        ],
+        "genre": "",
+        "author": "giovanne.gtr",
+        "created": "2026-12-10T14:43:51Z",
+        "modified": "2026-12-10T14:43:51Z",
+        "id": "urp-bb6ca69597f7e130"
+      },
+      "compat": {
+        "source": {
+          "device": "tank-g",
+          "device_name": "Tank-G v2",
+          "firmware": "M5.99",
+          "firmware_name": "UltraRig alpha 14",
+          "app": "UltraRig web alpha14"
+        },
+        "needs": {
+          "effects": [
+            "amp_clean",
+            "comp",
+            "ir",
+            "tremolo",
+            "ts9",
+            "vintage",
+            "whammy"
+          ],
+          "captures": [],
+          "irs": [
+            {
+              "name": "TF MESA ST 4X12A V30 57",
+              "bytes": 8064,
+              "rate_khz": 48,
+              "sha256": "67f4e60a68443aa2bc04468983f9ef78636d9b73efde0ee46a35aa871bef6841",
+              "attachment": "ir1"
+            }
+          ]
+        }
+      },
+      "sound": {
+        "chain": [
+          {
+            "amp": true
+          },
+          {
+            "id": "b1",
+            "type": "whammy",
+            "on": false,
+            "params": {
+              "intervalo_n": 9,
+              "direccion": 0,
+              "pedal_pct": 100,
+              "subida_ms": 407,
+              "bajada_ms": 150,
+              "mezcla_pct": 100,
+              "nivel_db": 3
+            }
+          },
+          {
+            "id": "b2",
+            "type": "whammy",
+            "on": false,
+            "params": {
+              "intervalo_n": 9,
+              "direccion": 0,
+              "pedal_pct": 100,
+              "subida_ms": 80,
+              "bajada_ms": 150,
+              "mezcla_pct": 100,
+              "nivel_db": 3
+            }
+          },
+          {
+            "id": "b3",
+            "type": "comp",
+            "on": true,
+            "params": {
+              "umbral_db": -24,
+              "ratio_x10": 40,
+              "ataque_ms": 1,
+              "release_ms": 258,
+              "nivel_db": 11,
+              "mezcla_pct": 100
+            }
+          },
+          {
+            "id": "b4",
+            "type": "ts9",
+            "on": true,
+            "params": {
+              "drive_pct": 1,
+              "tono_pct": 26,
+              "nivel_db": -15,
+              "os_n": 1,
+              "limpio_pct": 8
+            }
+          },
+          {
+            "id": "b5",
+            "type": "amp_clean",
+            "on": true,
+            "params": {
+              "ganancia_pct": 36,
+              "graves_pct": 10,
+              "medios_pct": 0,
+              "agudos_pct": 69,
+              "presencia_pct": 95,
+              "nivel_db": 3,
+              "os_n": 1
+            }
+          },
+          {
+            "id": "b6",
+            "type": "ir",
+            "on": true,
+            "params": {
+              "mezcla_pct": 100,
+              "nivel_db": 0,
+              "largo_ms": 0,
+              "lowcut_hz": 0,
+              "highcut_hz": 0
+            },
+            "ir": {
+              "name": "TF MESA ST 4X12A V30 57",
+              "bytes": 8064,
+              "rate_khz": 48,
+              "sha256": "67f4e60a68443aa2bc04468983f9ef78636d9b73efde0ee46a35aa871bef6841",
+              "attachment": "ir1"
+            }
+          },
+          {
+            "id": "b7",
+            "type": "tremolo",
+            "on": false,
+            "params": {
+              "vel_chz": 785,
+              "prof_pct": 40,
+              "forma_pct": 4,
+              "sync": 0,
+              "estereo": 1,
+              "nivel_db": 0
+            }
+          },
+          {
+            "id": "b8",
+            "type": "vintage",
+            "on": true,
+            "params": {
+              "tiempo_ms": 556,
+              "realim_pct": 20,
+              "mezcla_pct": 35,
+              "tono_pct": 64,
+              "sync": 0,
+              "mod_pct": 30
+            }
+          }
+        ],
+        "amp": {
+          "present": false,
+          "on": false,
+          "capture": null,
+          "tone": {
+            "volume": 108,
+            "bass": -76,
+            "mid": -41,
+            "treble": 15,
+            "presence": 52,
+            "drive": -120
+          }
+        },
+        "cab_ir": {
+          "name": "TF MESA ST 4X12A V30 57",
+          "bytes": 8064,
+          "rate_khz": 48,
+          "sha256": "67f4e60a68443aa2bc04468983f9ef78636d9b73efde0ee46a35aa871bef6841",
+          "attachment": "ir1"
+        },
+        "gain_db": {
+          "in": 0,
+          "out": 0
+        },
+        "tempo_bpm_x10": 1080,
+        "color": "#ffff00",
+        "scenes": [
+          {
+            "index": 0,
+            "name": "Clean",
+            "gain_db": {
+              "in": 0,
+              "out": 0
+            },
+            "amp_on": false,
+            "amp_tone": {
+              "volume": 108,
+              "bass": -76,
+              "mid": -41,
+              "treble": 15,
+              "presence": 52,
+              "drive": -120
+            },
+            "blocks": {
+              "b1": {
+                "on": false,
+                "params": {
+                  "intervalo_n": 9,
+                  "direccion": 0,
+                  "pedal_pct": 100,
+                  "subida_ms": 240,
+                  "bajada_ms": 150,
+                  "mezcla_pct": 100,
+                  "nivel_db": 0
+                }
+              },
+              "b2": {
+                "on": false,
+                "params": {
+                  "intervalo_n": 9,
+                  "direccion": 0,
+                  "pedal_pct": 100,
+                  "subida_ms": 80,
+                  "bajada_ms": 150,
+                  "mezcla_pct": 100,
+                  "nivel_db": 0
+                }
+              },
+              "b3": {
+                "on": true,
+                "params": {
+                  "umbral_db": -24,
+                  "ratio_x10": 40,
+                  "ataque_ms": 1,
+                  "release_ms": 258,
+                  "nivel_db": 11,
+                  "mezcla_pct": 100
+                }
+              },
+              "b4": {
+                "on": false,
+                "params": {
+                  "drive_pct": 50,
+                  "tono_pct": 0,
+                  "nivel_db": -13,
+                  "os_n": 1,
+                  "limpio_pct": 8
+                }
+              },
+              "b5": {
+                "on": true,
+                "params": {
+                  "ganancia_pct": 36,
+                  "graves_pct": 10,
+                  "medios_pct": 0,
+                  "agudos_pct": 69,
+                  "presencia_pct": 95,
+                  "nivel_db": -6,
+                  "os_n": 1
+                }
+              },
+              "b6": {
+                "on": true,
+                "params": {
+                  "mezcla_pct": 100,
+                  "nivel_db": 0,
+                  "largo_ms": 0,
+                  "lowcut_hz": 0,
+                  "highcut_hz": 0
+                }
+              },
+              "b7": {
+                "on": true,
+                "params": {
+                  "vel_chz": 785,
+                  "prof_pct": 60,
+                  "forma_pct": 29,
+                  "sync": 0,
+                  "estereo": 1,
+                  "nivel_db": 0
+                }
+              },
+              "b8": {
+                "on": false,
+                "params": {
+                  "tiempo_ms": 556,
+                  "realim_pct": 20,
+                  "mezcla_pct": 35,
+                  "tono_pct": 64,
+                  "sync": 0,
+                  "mod_pct": 30
+                }
+              }
+            }
+          },
+          {
+            "index": 1,
+            "name": "",
+            "gain_db": {
+              "in": 0,
+              "out": 0
+            },
+            "amp_on": false,
+            "amp_tone": {
+              "volume": 108,
+              "bass": -76,
+              "mid": -41,
+              "treble": 15,
+              "presence": 52,
+              "drive": -120
+            },
+            "blocks": {
+              "b1": {
+                "on": false,
+                "params": {
+                  "intervalo_n": 9,
+                  "direccion": 0,
+                  "pedal_pct": 100,
+                  "subida_ms": 240,
+                  "bajada_ms": 150,
+                  "mezcla_pct": 100,
+                  "nivel_db": 0
+                }
+              },
+              "b2": {
+                "on": false,
+                "params": {
+                  "intervalo_n": 9,
+                  "direccion": 0,
+                  "pedal_pct": 100,
+                  "subida_ms": 80,
+                  "bajada_ms": 150,
+                  "mezcla_pct": 100,
+                  "nivel_db": 0
+                }
+              },
+              "b3": {
+                "on": false,
+                "params": {
+                  "umbral_db": -24,
+                  "ratio_x10": 40,
+                  "ataque_ms": 1,
+                  "release_ms": 258,
+                  "nivel_db": 11,
+                  "mezcla_pct": 100
+                }
+              },
+              "b4": {
+                "on": true,
+                "params": {
+                  "drive_pct": 16,
+                  "tono_pct": 26,
+                  "nivel_db": -15,
+                  "os_n": 1,
+                  "limpio_pct": 8
+                }
+              },
+              "b5": {
+                "on": true,
+                "params": {
+                  "ganancia_pct": 36,
+                  "graves_pct": 10,
+                  "medios_pct": 0,
+                  "agudos_pct": 69,
+                  "presencia_pct": 95,
+                  "nivel_db": -6,
+                  "os_n": 1
+                }
+              },
+              "b6": {
+                "on": true,
+                "params": {
+                  "mezcla_pct": 100,
+                  "nivel_db": 0,
+                  "largo_ms": 0,
+                  "lowcut_hz": 0,
+                  "highcut_hz": 0
+                }
+              },
+              "b7": {
+                "on": true,
+                "params": {
+                  "vel_chz": 785,
+                  "prof_pct": 40,
+                  "forma_pct": 4,
+                  "sync": 0,
+                  "estereo": 1,
+                  "nivel_db": 0
+                }
+              },
+              "b8": {
+                "on": false,
+                "params": {
+                  "tiempo_ms": 556,
+                  "realim_pct": 20,
+                  "mezcla_pct": 35,
+                  "tono_pct": 64,
+                  "sync": 0,
+                  "mod_pct": 30
+                }
+              }
+            }
+          },
+          {
+            "index": 2,
+            "name": "",
+            "gain_db": {
+              "in": 0,
+              "out": 0
+            },
+            "amp_on": false,
+            "amp_tone": {
+              "volume": 108,
+              "bass": -76,
+              "mid": -41,
+              "treble": 15,
+              "presence": 52,
+              "drive": -120
+            },
+            "blocks": {
+              "b1": {
+                "on": false,
+                "params": {
+                  "intervalo_n": 9,
+                  "direccion": 0,
+                  "pedal_pct": 100,
+                  "subida_ms": 407,
+                  "bajada_ms": 150,
+                  "mezcla_pct": 100,
+                  "nivel_db": 3
+                }
+              },
+              "b2": {
+                "on": false,
+                "params": {
+                  "intervalo_n": 9,
+                  "direccion": 0,
+                  "pedal_pct": 100,
+                  "subida_ms": 80,
+                  "bajada_ms": 150,
+                  "mezcla_pct": 100,
+                  "nivel_db": 3
+                }
+              },
+              "b3": {
+                "on": true,
+                "params": {
+                  "umbral_db": -24,
+                  "ratio_x10": 40,
+                  "ataque_ms": 1,
+                  "release_ms": 258,
+                  "nivel_db": 11,
+                  "mezcla_pct": 100
+                }
+              },
+              "b4": {
+                "on": true,
+                "params": {
+                  "drive_pct": 1,
+                  "tono_pct": 26,
+                  "nivel_db": -15,
+                  "os_n": 1,
+                  "limpio_pct": 8
+                }
+              },
+              "b5": {
+                "on": true,
+                "params": {
+                  "ganancia_pct": 36,
+                  "graves_pct": 10,
+                  "medios_pct": 0,
+                  "agudos_pct": 69,
+                  "presencia_pct": 95,
+                  "nivel_db": 3,
+                  "os_n": 1
+                }
+              },
+              "b6": {
+                "on": true,
+                "params": {
+                  "mezcla_pct": 100,
+                  "nivel_db": 0,
+                  "largo_ms": 0,
+                  "lowcut_hz": 0,
+                  "highcut_hz": 0
+                }
+              },
+              "b7": {
+                "on": false,
+                "params": {
+                  "vel_chz": 785,
+                  "prof_pct": 40,
+                  "forma_pct": 4,
+                  "sync": 0,
+                  "estereo": 1,
+                  "nivel_db": 0
+                }
+              },
+              "b8": {
+                "on": true,
+                "params": {
+                  "tiempo_ms": 556,
+                  "realim_pct": 20,
+                  "mezcla_pct": 35,
+                  "tono_pct": 64,
+                  "sync": 0,
+                  "mod_pct": 30
+                }
+              }
+            }
+          }
+        ],
+        "active_scene": 2,
+        "stereo": true
+      }
+    }
+  ],
+  "attachments": {
+    "ir1": {
+      "kind": "ir",
+      "format": "tkgj",
+      "name": "TF MESA ST 4X12A V30 57",
+      "bytes": 8064,
+      "rate_khz": 48,
+      "gain_mdb": -7293,
+      "sha256": "67f4e60a68443aa2bc04468983f9ef78636d9b73efde0ee46a35aa871bef6841",
+      "data": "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SgBeAF8AYABfAEYAOgAIAAEA0P/R/9P/4v/0/wYADwAaABcAIgAuACgAQgAzADUAHwAbAAsAFgAZAB8AMQAoACIAFAD3//3/5//3//P/9f////X/6v/e/93/zf/Z/97/5P/2//L/+f/x/+z/2//X/8j/tv+m/57/mP+p/8T/2f/3/wQAGQAoABoALQANAB4AEQAMAAkA9P/a/9L/s/+v/77/vf/1/+v/HQAQACIADQDu/+X/xf/P/8L/zv/Y/9X/6P/v//b/CAAYABwAHAAVAAUA8v/f/9D/y//J/9H/0P/N/9P/y//W/9b/5f/f/9//0f/B/7f/oP+g/6j/qP/G/8L/0P/L/8X/1P/Z//z/DwA1ADQAMwArAAQACQDi/+//5//8/xcAJwBCAEsAUwBhAGAAagBkAF8ASgA+ABsADwD7//T/6//m//j/+/8GAA0ADgAOACgAJABKAFQAVgBfAE0AOAAxAAsAGgACAAsACgD5//3/5//p/+H/5//x/+3/9//q/9f/1f/B/8D/w//S/+X/7P/7//3/+f/1//H/7v/2//X//v8QAAEAIAASAB0ALQAhAC8AJQAeACoAGQAjABcAGgAWABEACgDx//r/3f/0/9T/5v/d/9//6f/i/+P/5P/a/+H/4P/U/9//yv/X/87/7//3/xYALwA1AE0AOgBEACwAMAAXABAACAAGAPj/BAD1//z/+f/p/+j/x/+5/63/lP+u/5//wf+//8//x//H/7n/sP+y/6b/wf/B/+H/5P/6//n/BgD3//z/6f/h/9v/1P/X/9r/8v/1/xQAFwAyADUAOAA1ACwAKAAlABwAGAASAAkABgAGAPz/AwD2//n/9f/w//f/8P/+//r/CwAGABYAGgAXACsAEAAgABIAGwAdAB4ANgAyAEgASABKAD4AKwAXAPD/5//R/8T/z//B/9D/0P/h/+T/CgAPACsAMAAvACUAEwACAOr/7v/d////+/8fACQANAA6AD8APABKAE0AUABUAEYAPwAhABIA9//p/+n/5v/4//7/BwARAAsAHgAOABwACAAEAPn/4//j/8r/4P/g/wIAFQAfACQACgD+/+X/2P/a/9z/9P/2/wYABAAFAAEABAD7/wUABgACAAoABQAKABAACgAVABEABAAHAOv//P/1/+/////j//j/7P/2//n//v8CAP///f/o/93/yf/H/8j/xf/g/+L//f8MABcAJwAwADMAPQA8ADkAOwA2ADIAIAAfAAYADwD4/wcA+v8HAAYAGwAZADAALAAyADIALAAlAB0ACAAAAPD/3//p/9f/7//a/+7/4f/Y/9f/xf/N/8H/2P/h//j/FAATADcAIgA6AB4AJwAXABsAGgAQABYABAAUAPn/BQDx//n//v8CAAAAAgD1//v/7f/w//L//v8IABQAJQAfADAAHgAoABcAHAAPAB0ABwAeAAUAFQAOABEAIQASAC8AIAAqABoAEwABAP3/7v/u/+//5//7/+T/9v/b/+L/3v/X/+P/4P/d/+n/3//r/+3/9f8EAA4AHwAoADUAPgA6ADgALgAfACIAFQAeABMAFAASABIABwAOAPr//f/4/+n/+f/u//X//v/1/wwA+P8MAP3/CAAAAAgADwAUACQAIgAwACEAKAABAAUA2P/f/8P/yP/J/9D/4P/u//v/CwAEAAwAAAACAAEA/P////n/AgAFAAsABwAAAP//8f/z/+P/5v/c/93/1v/M/8b/vf/E/8r/0f/l//D/AwACAA4AFgASACgAGwAqACQAJwAiAA8ACgDv//D/3//e/+D/1//q/+b/+f/8/w8AEwAYAB0AEgAVAAkADwABAAgA+P/5//P/6//m/9n/4f/P/9X/0//L/9n/2f/i//X/6v8FAPv/BAACAAIA+v8HAP3/BAAGAPn/AADx/+z/6v/q//D/+v/+/w0AAQAOAPv/AADp//X/3f/y/+X/6//s/9//7P/a/+r/4P/u/+j/9v/z/wMA/f8IAAoAAwAJAPj/AwDx/wUA+f8MAAoAGAAWABgAEAADAAYA9P/9/+v/9//h//v/3f/6/+D/7P/s/9//7v/V/+T/z//Y/8//1f/Z/93/7f/0//v////3/////v/9/w8ADQAjACMAJwAhACAABwAGAOn/7v/g/+r/6//4//7/CQAJAAoACgAHAAUABgABAAUAAQD9////9f/6//H/7f/o/+P/3//j/+D/4//v/+3//v8AAP//DwAEAB0ADwAbABAADwAPAPz/BADw//r/6//w/+j/6f/r/+3/5//0/+X/9P/w//b/+f/+//v/BAACAAEACQD7/wkA8f8GAOn/AQDt//j/AADw/woA8/8HAAcA/P8TAPT/CADz//j/8v/0//j/AwAHABMADwANAAUA/P/x/+7/6v/u//X/+v8DAAYADgAQABQAEgATABgAEwAoACIANwAzADoAMgAyACUAIwAgAB8AIQAkACYAIgAlABgAGwANABIADAAJAA8AAQAUAAQADgAKAAQAEwADABgAAwAaAAQAFQAJAA4ADQAMABEACwARAAQADAALAAcAFQAQACcAIwAwACsALAAuACoALAAwACkALgAiAB0AEAAEAPj/8P/r/+f/7//w//r//v8DAPz/AADv//X/5//t//L/8/8IAAQAHAATACMAFgAaABUADQATAA0AFQAVABoAGwAdABwAEAAXAAYAEQADABQAAgAWAAcADwAGAAUAAQD//wcA9v8MAOj/BwDf/+//4f/d/+n/4v/4/+7/AAD0/wEA8/8FAPn/DAANAA4AHwALAB4AAQANAPf//v/8/wQACQAWABMAIwAXACMAEgASAA8AAQABAPX/8f/z//L/AAD7/w0ABAARAAAABQD7//n/+v/3//r/9P/1/+v/7//t/+z/9f/0//f/+//0//7/7//8//L/9f/5//j/AAAAAAgACAALAAoAAwAEAPr/+//y//b/8P/0//3/+v8KAAkADgAWAA8AFgAMAA4ACgAJAAsABwAMAAUADAAGAAoABQAEAP//+f/0/+7/7//u/+v/+f/0//z/+v/x//b/5P/y/+T/8f/0//T/+f/4//b//P/8/wYACQAXAA4AHAAHABAA+P///+3/8P/r/+n/6P/r/+X/9P/s//v/+f/4/wQA+P/8//r/7//z/+z/7P/u/+z/6//v/+P/7P/g/+f/6P/n//P/8P/9//f/BAD5/wsA//8OAAEABwD5//7/6//3/+H/8P/m/+f/7P/h//L/5//2//b/+v/3//7/7P8BAN//+f/p/+7/8//l/+7/4f/k/+L/3//m/+P/8f/s//b/9v/9/wcACAASABEAHAASABUACwAHAAMAAAD7//v/+P/6/wAA+f8NAP7/DwAEAAQA+v/z/+3/4v/q/+H/8v/w/wAA+/8MAAAAEAADAAQABQD5/wYA/f8DAAgABAALAAcAAgABAPf/8v/5//D/AQD9/wsACQAUAAkAEgAIAAwADwAOAA8AEgAEAA0A8////+v/9P/w//j/+f8FAP3/CgD3/wQA8f/1//b/6//9/+//AQABAAYADQAKAA0ADAAIAAIACAD3/wgA+P8BAAMAAAAOAP//EAAIAAwAFAALABIADQAGAA0A+P8MAPf/CwAAAAkACAADAAIA/v/0//f/8v/0////9/8IAPz/BQACAPv/BQD2/wQA+//8//7/8f/2/+//6f/w/+r/9v/2//7/BQAFAAwABwAGAAQAAQAFAPr/CQDv/w0A5v8GAOz/+P/9/+j/AgDh//z/2//z/9f/8v/f//L/9f/1/wUAAgAAABEAAAARAAgABQANAAQACgAJAAUABQADAAAA/P/9//f////3/wYA/P8NAAQAEQAJAA8ACQAKAA0ABwARAA0AFQASABMADgAQAAUADQD6/woA9f8IAPz/AgAJAP3/DQD7/wgA+//+//7/+f8DAAAABAAHAAMAAgAFAP7/CAABAAkABgAHAAwADAAPABIAEAATABcAEQAaABEAFQAaABIAHgASABkADQAPAAUACgAHAAgACQAFAAUAAQACAP//AAAAAAQABwALAAkADAAGAAgACAADABMAAwAdAAsAHAAWABEAGAAGABcAAAAWAAYAFAASAA8AHwAUACIAGgAdABsAGAAZABYAFQAXABQAGAARABAABwACAP//+//+/wEABQAIAAkAAgADAPH/8//f/+r/3//t/+3/9P////j/CwD+/wkACAAAAA0A/f8JAAMAAAAHAPj////0//H/9P/p//j/6//2//H/8P/x/+//6//z//H/9P/9//3/AgAHAAUAAwAFAPX/+P/r/+r/6P/q/+7/9f/0/wMA9v8JAPD/CAD0//7////6/wYAAQAGAAQACwAGABAABAAOAAAACQD//wUA/P8BAP7/+P8AAPT/AAD7/wIAAwACAAYA+/8BAPb//f/4/wAA/v8IAAQABwAIAP//CQACAAgACQAJAAoABgADAPz/AADv/wIA7P8AAPb//f8AAAAA//8DAAAA+f8DAPL/AgD4//3/AAD+////BwD5/w4A9/8IAAAA//8JAPv/CAABAAIACwD4/w0A8/8KAPj/AgAHAPf/EAD0/wUA8P/0/+7/7P/x/+//9//6////BQAJAAcAEQAPABMAFAAQAA0ABwAFAP7/BAD4/wMA/P/+//7/9f/3//P/7v/4/+3/AAD4/wQAAgAGAAEAAwD4//z/9P/1//f/8v/7//P/+v/2//T/+v/x//7/8v8JAPv/CgAKAAUAEAAJAAkAFgD//xUA+/8CAPz/8f/3//H/9P/3//r//f/9/wAA9v/8/+z/8v/t/+b/9P/i//j/7P/1//P/8//u/+//6P/k/+n/5P/w//b//f/8/wcA9/8BAPX/7//3/+n/+v/w//7//f8BAAYAAAAJAPz/BQD8//3////z//r/7//3/+3//P/x////AgD7/w0A+P8KAPf/AgD9//3/CAD8/wwAAQAFAAgA+/8NAPf/DQD8/woAAwAEAAcA+/8GAPn//f8BAPL/BwD0/wIA/f/+////BAD4/wsA+P8LAAAACAAFAAUACgD+/woA//8HAAkAAgAOAP7/BgD8//r/AAD5/wcAAQAOAAgADQAIAAgADAAEABQACAAUAA4ADAAQAAQACgAFAAMACwACAAgAAwAEAP//AwD7/wQA//8BAAcAAAAJAAYABAAMAAAADAACAAAAAwD3//z/9v/2//T/AQDx/w4A9v8MAAMA/f8KAPD/CQDv/wEA+f/6/wEA/P8BAAQAAAAFAAEA//8AAP7//f/+/wIA/P8IAPz///8BAOz/AQDs//z//f/8/wkABQAHAAkA//8DAPj//P/1//r/9v/+////AQAHAAAAAwD+//f/+v/0//b//v/2/wUA/f8CAAUAAAAEAAcAAgAHAAcA//8MAPr/CQD7/wIA/f/6//z/9/////n/BwD8/w8AAQARAAIADAACAAUAAwABAAMA/P8HAPb/CwD3/wMA///1/wAA7f/8//D/+//4/wMA+/8KAPz/BwADAP//CQD//wkAAQALAAEADQABAAwAAwAHAAUABAAFAAMABAACAAMAAwACAAYA/f8JAPr/BgD7//3/AgD3/wgA9/8HAPz/AwD9/wMA+v8EAPz/AgABAAEAAgABAAEAAwACAAUABAAGAAQABwAAAAkA/v8IAP//AwABAP//AgD9/wMA//8DAAAAAQD+///////7/wMA+v8EAAAA//8GAPv/BgD7/wAA///9/wAA/f8AAP3////9//z/AAD5/wIA+////wAA/v8BAP//AQAAAAIA//8CAAAAAAAAAP//AAAAAP//AQAAAAAAAAD//////v/+///////+/wAA/v///////v8AAP7/AQD+/wAA/////wAA//8BAP7/AQD//wAAAAD//wAA//8AAP//AAAAAP//"
+    }
+  }
+}
