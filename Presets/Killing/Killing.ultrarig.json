@@ -1,0 +1,243 @@
+{
+  "format": "ultrarig-preset",
+  "version": 1,
+  "min_reader": 1,
+  "kind": "preset",
+  "exported": "2026-12-12T01:32:22Z",
+  "app": "UltraRig web alpha14",
+  "presets": [
+    {
+      "meta": {
+        "name": "Killing",
+        "description": "",
+        "tags": [],
+        "genre": "",
+        "author": "giovanne.gtr",
+        "created": "2026-12-12T01:32:22Z",
+        "modified": "2026-12-12T01:32:22Z",
+        "id": "urp-ede5843b59a2bb2e"
+      },
+      "compat": {
+        "source": {
+          "device": "tank-g",
+          "device_name": "Tank-G v2",
+          "firmware": "M5.99",
+          "firmware_name": "UltraRig alpha 14",
+          "app": "UltraRig web alpha14"
+        },
+        "needs": {
+          "effects": [
+            "amp_hi",
+            "comp",
+            "hybrid",
+            "ir",
+            "whammy"
+          ],
+          "captures": [],
+          "irs": [
+            {
+              "name": "TF MESA ST 4X12A V30 57",
+              "bytes": 8068,
+              "rate_khz": 48,
+              "sha256": "0813f1a505e46ecac45bfcd15a285addcd8fd45f345dc30f6091c4cfb8ac2eb4",
+              "attachment": "ir1"
+            }
+          ]
+        }
+      },
+      "sound": {
+        "chain": [
+          {
+            "id": "b1",
+            "type": "whammy",
+            "on": false,
+            "params": {
+              "intervalo_n": 9,
+              "direccion": 0,
+              "pedal_pct": 100,
+              "subida_ms": 120,
+              "bajada_ms": 80,
+              "mezcla_pct": 100,
+              "nivel_db": 0
+            }
+          },
+          {
+            "amp": true
+          },
+          {
+            "id": "b2",
+            "type": "comp",
+            "on": true,
+            "params": {
+              "umbral_db": -24,
+              "ratio_x10": 40,
+              "ataque_ms": 8,
+              "release_ms": 150,
+              "nivel_db": 6,
+              "mezcla_pct": 100
+            }
+          },
+          {
+            "id": "b3",
+            "type": "amp_hi",
+            "on": true,
+            "params": {
+              "ganancia_pct": 31,
+              "graves_pct": 30,
+              "medios_pct": 6,
+              "agudos_pct": 43,
+              "presencia_pct": 69,
+              "nivel_db": -6,
+              "os_n": 3
+            }
+          },
+          {
+            "id": "b4",
+            "type": "ir",
+            "on": true,
+            "params": {
+              "mezcla_pct": 100,
+              "nivel_db": 0,
+              "largo_ms": 21,
+              "lowcut_hz": 0,
+              "highcut_hz": 10664
+            },
+            "ir": {
+              "name": "TF MESA ST 4X12A V30 57",
+              "bytes": 8068,
+              "rate_khz": 48,
+              "sha256": "0813f1a505e46ecac45bfcd15a285addcd8fd45f345dc30f6091c4cfb8ac2eb4",
+              "attachment": "ir1"
+            }
+          },
+          {
+            "id": "b5",
+            "type": "hybrid",
+            "on": true,
+            "params": {
+              "tamano_pct": 0,
+              "decay_pct": 15,
+              "amort_pct": 0,
+              "predelay_ms": 0,
+              "mezcla_pct": 24,
+              "nivel_db": 0,
+              "er_pct": 37
+            }
+          }
+        ],
+        "amp": {
+          "present": false,
+          "on": true,
+          "capture": null,
+          "tone": {
+            "volume": 0,
+            "bass": -29,
+            "mid": 61,
+            "treble": -26,
+            "presence": 0,
+            "drive": -30
+          }
+        },
+        "cab_ir": null,
+        "gain_db": {
+          "in": 0,
+          "out": 0
+        },
+        "tempo_bpm_x10": 1080,
+        "color": null,
+        "scenes": [
+          {
+            "index": 0,
+            "name": "",
+            "gain_db": {
+              "in": 0,
+              "out": 0
+            },
+            "amp_on": true,
+            "amp_tone": {
+              "volume": 0,
+              "bass": -29,
+              "mid": 61,
+              "treble": -26,
+              "presence": 0,
+              "drive": -30
+            },
+            "blocks": {
+              "b1": {
+                "on": false,
+                "params": {
+                  "intervalo_n": 9,
+                  "direccion": 0,
+                  "pedal_pct": 100,
+                  "subida_ms": 120,
+                  "bajada_ms": 80,
+                  "mezcla_pct": 100,
+                  "nivel_db": 0
+                }
+              },
+              "b2": {
+                "on": true,
+                "params": {
+                  "umbral_db": -24,
+                  "ratio_x10": 40,
+                  "ataque_ms": 8,
+                  "release_ms": 150,
+                  "nivel_db": 6,
+                  "mezcla_pct": 100
+                }
+              },
+              "b3": {
+                "on": true,
+                "params": {
+                  "ganancia_pct": 31,
+                  "graves_pct": 30,
+                  "medios_pct": 6,
+                  "agudos_pct": 43,
+                  "presencia_pct": 69,
+                  "nivel_db": -6,
+                  "os_n": 3
+                }
+              },
+              "b4": {
+                "on": true,
+                "params": {
+                  "mezcla_pct": 100,
+                  "nivel_db": 0,
+                  "largo_ms": 21,
+                  "lowcut_hz": 0,
+                  "highcut_hz": 10664
+                }
+              },
+              "b5": {
+                "on": true,
+                "params": {
+                  "tamano_pct": 0,
+                  "decay_pct": 15,
+                  "amort_pct": 0,
+                  "predelay_ms": 0,
+                  "mezcla_pct": 24,
+                  "nivel_db": 0,
+                  "er_pct": 37
+                }
+              }
+            }
+          }
+        ],
+        "active_scene": 0,
+        "stereo": true
+      }
+    }
+  ],
+  "attachments": {
+    "ir1": {
+      "kind": "ir",
+      "format": "tkgj",
+      "name": "TF MESA ST 4X12A V30 57",
+      "bytes": 8068,
+      "rate_khz": 48,
+      "gain_mdb": -7243,
+      "sha256": "0813f1a505e46ecac45bfcd15a285addcd8fd45f345dc30f6091c4cfb8ac2eb4",
+      "data": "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CQDr//T/6P/o//b/6/8RAPH/KgAIACQAHgAVACgAIQAlAC0AIgAyAC4AJgA6ABoAQwArAEoAOABGADkAOgA1ACcALAAnABUALgAGAC0ABgAaABEACgAcAAkAGAAOABMADgARABMAGAAgABoAJQAUAA0ACQD5//H/8//i/wEAAAANAC8AGABOADcAVABVAFEAWwBLAEQAPgAtACMAIAAKABMACQADAAMA8v/t/+X/4v/k/+n/6//4//L//v/2//b//v/2/w4ABgAfABsAHQAkAA0AFwD//wwAEgAZACMAMQAqADYAJAAeABUACAAJAAUADwAPABwAGAAbAB4ACQAjAAIAGQD9//z/8v/a/+H/yf/U/9X/0//w/9n/+//h//j/8P/6/wkADgAZACkAHgAqAB0AGAAbABMAEgAaAA0AHwAUABUAFwANAAkAFwD5/xcA+P8CAPn/7f/5//D/DAD8/ykA/f8sAPX/BQD1/+T/9v/p//b/9/////T/+v/r//H/7f/y//H/8//q/+r/6P/g//H/6P8BAP7/DAAPABMAFQAYAA8ACAD+//b/5P/k/9j/4f/m/+//+v8GAA4AEQAWABEAEwAbABcAIQAiABoAIAAKABMA/P8FAPj/CQD4/xAA+P8BAO7/5v/f/+T/3v/2//j/AgAKAP//AAD1/+z/7P/c/+v/2//y/+n/AQD5/xEACAATABoAAwAfAPX/DwDx//z/6f/s/+X/5f/s//H/8/8DAPb/BQDy//n/5f/o/9r/2v/V/9X/2f/T/+D/3f/m/+b/4f/m/+X/6f/v//n/+P8GAP//AgAAAPj/+v/0//X/9P/8/+3/AwDo//j/8f/e//H/z//h/9v/1v/p/9//9P/s//f/7//1/+3/7//u/+X/7v/d/+L/2//P/9f/yv/M/+H/xf/2/9j/+f/7//r/GAADABsADAAWAAYACwD0//r/8//1/wEAAAALABoAEgAeAAwACgD5//n/5P/w/93/7//q//L/9v/2//P/9f/v/+3/9v/x/wwAAQAaAAQAGgD9/w0A9f8BAPv//f8GAP//CQAFAAcAAwAHAP//CgD//wsACgAUABEAHwAXAB8AFgANAAcA8//7/+D/9v/f//P/6f/z//T/8//z//n/7P8AAPH/AAD6//7/AwAEAAkADQANABAAEAAGABMA9v8QAOz/BwDq/wAA8/8DAAYACwAXAA8AHgALABsABwAdAAkAHgAQABoAEQAQAAkA//8CAO//AgDs////8v/7/wAA+f8GAPj/AAD5/wMAAAAIAAcACQD+////5P/s/9b/4v/a/+n/6P/4/+/////x//f/AADx/w4A9/8XAAMAFAAIAAYABQD0/wAA5//3/+f/8v/q/+n/6f/j/+L/5v/i/+j/7P/u//X/+P/+/wUACQAVAA8AGwAMABUABAALAPz/AgAAAAAACAD//wMACAD2/xAA8f8KAAMA/v8UAAAAFAAJABMADgAdAA8AHQASABEAEQAJAAYADgD+/wcAAwD3/wUA8P/+//j////+/wUAAQABAAkA/f8PAAMAEAAGAA8ABgACAAYA+/8JAAIADQATABEAGAATABQAEAAPAA0AEwARABwAHgAbACwAFQArABEAJQAUABcAHAAFABwA/P8OAP7/AgALAAMAFAAFAAwABQD8/wcA8f8QAPz/GgATAB4AHQAaABwADwAWAAcAEAAHABAACAAYABAAIwAWACIAGAAeABkAIwAhACwALgAtADEAJwApACYAIAAkABoAGQAVAA4ACwAFAAoAAgAIAAIA9f8AAN7/9f/Y/+b/4v/k/+//7f/8//b/BgAAAAgACgACABMAAAAYAP7/FQD8/woA9//6//X/6//x/+f/6//u/+z/8f/w/+r/9P/q//T/8v/3//3//P8BAPn/+P/v/+//7P/o/+n/6P/l//D/7P/2//v/+P8JAPv/CQAAAAgA/v8JAPb/CADw/wQA8/8BAAAACgAPABYAGAAUABgAAQAVAO//EADo/wcA7/8DAPX/AgD2/wIA8v/6/+//7//4//H/BQD//w0ADgAOABYADQATABMACAAZAPv/DwD6//f////s/wIA9P/9/wEA9f////H/9P/3//D//v/5/wAABAD6/wYA9/8AAPn//v/6/wYA//8NAAkABAALAPv/DAD3/wsA+/8JAAAABQAGAPz/DgDx/w0A8P/9//X/7f/w/+z/5P/t/+b/8P/x//7//v8UAAsAGgAWAAoAGgABABMABwAMAAgADAD9/wcA8v/8//D/+f/z//f/+//w/wUA6/8GAO7/AAD5//j/AQDx/wAA8v/+//r/+v/9//b//P/z//D/8//k//j/5f/+//P/BwD+/xIACAATAAwACwAIAAsA/v8PAPf/CAD8//n/AgDz//z/+f/4//T/AADk/wAA4P/x/+v/5v/q/+7/3v/1/9n/7f/e/+f/4P/p/+r/5//8/+D/AwDe//j/6P/t//b/7f/3//L/7//0/+X/+v/l/wsA8v8cAAEAGgAJAP//BgDq//n/6v/y//H/9//z/wAA+v8AAAQA+/8DAPz/9/8BAPP/AgABAPz/EgD7/xQA//8JAAMAAgAIAAQABwADAP7//f/z//T/9P/y/////P8JAAEABwD5////8P////b/CQAGABMAEAAUAAoACQAEAAAABQD+/wwA+f8PAPv/AQAGAO7/CwDw/wMABAD+/xEACwAPABYADQAYAAsAFgAIABQADAAOABAADwAKABEAAAANAAAABAAKAP7/CAAFAPz/CQD8/wEABgD8/wsAAAAKAAMABwADAAEAAwD2//3/7v/5//X/9P8IAPL/GAD4/xMAAQADAAAA/v/2/wAA9f/8/wAA9f8FAPT/AQD7//r/AQD7/woA+/8QAPH/CAD0//f/AwDv/wcA+P/+/wEA+P8BAP7/AAAKAP7/CwD4////8//y//X/8P8AAPP/DQD2/w4A9v8BAPj/8f/+/+7/AwD2/wMAAgD//w8A/f8VAAMAEQAHAAoABAAEAAEA+/8BAPf/AQD5//z/AAD6/wkAAgAKAA0AAgAVAPv/FgD7/xMAAQANAAMAAQAFAPP/DgDq/xcA5v8RAOv/9//3/+H/AgDp/wgAAgAHAAkABwAAAAYA/v8FAAUACwAGABAABAALAAQACAAGAAoABwAOAP//DQD6/wcA/v8BAAEAAQABAAAAAwD8/wgA/P8KAAEABwAEAAIAAAD///v////6/wAA/f8BAAIAAgAFAP//BgD+/wMAAwABAAwA//8QAAAADAADAAMACQD7/w8A+P8NAPv/BwD9/wMA/v8CAP7/AQD+/wAA/P8BAPz/AgAAAP7/BAD4/wUA9P8BAPb//v/9//z/AwD9/wAA/v/7//3//P/7/wAA/P8DAP7/AwAAAAAAAwD//wQAAAACAAEAAAAAAP3////8/////f///wAA/v8BAP3/AAD9/wAA/f8BAP7///////z/AQD9/wAAAQD+/wIA/v8BAP///v////3////9////////////AAD//wEAAAABAA=="
+    }
+  }
+}
